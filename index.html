@@ -1,57 +1,267 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <title>Exercice Blume</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Exercice Blume</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Righteous&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/3379e155de.js" crossorigin="anonymous"></script>
 </head>
 <body>
-
-  <main class="products">
-    <h1>Products</h1>
-
-    <section class="products-grid">
-        <!-- ARTICLE 1 -->
-      <article class="product-card">
-        <h2>Meltdown Acne Oil</h2>
-        <p class="subtitle">Oil for Acne-Prone Skin</p>
-        <p class="reviews">(4796)</p>
-        <p class="price">$47.00</p>
-        <button>Add to cart - $47.00</button>
-        <p class="badge">Best Seller</p>
-      </article>
-<!--  ARTICLE 2 -->
-      <article class="product-card">
-        <h2>Meltdown Acne Oil</h2>
-        <p class="subtitle">Oil for Acne-Prone Skin</p>
-        <p class="reviews">(4796)</p>
-        <p class="price">$47.00</p>
-        <button>Add to cart - $47.00</button>
-        <p class="badge">Best Seller</p>
-      </article>
-
-      <article class="product-card">
-        <h2>Meltdown Acne Oil</h2>
-        <p class="subtitle">Oil for Acne-Prone Skin</p>
-        <p class="reviews">(4796)</p>
-        <p class="price">$47.00</p>
-        <button>Add to cart - $47.00</button>
-        <p class="badge">Best Seller</p>
-      </article>
-
-      <article class="product-card">
-        <h2>Meltdown Acne Oil</h2>
-        <p class="subtitle">Oil for Acne-Prone Skin</p>
-        <p class="reviews">(4796)</p>
-        <p class="price">$47.00</p>
-        <button>Add to cart - $47.00</button>
-        <p class="badge">Best Seller</p>
-      </article>
-
-
-    </section>
-
-  </main>
-
+    
+    <main class="wrapper">
+        <h1>Products</h1>
+        
+        <section class="products-grid">
+            
+            <!-- ARTICLE 1 -->
+            <article class="product-card best-seller">
+                <a href="#">
+                    <img src="images/product_1.webp" alt="Meltdown Acne Oil">
+                </a>
+                <div class="center">
+                    <h2>Meltdown Acne Oil</h2>
+                    <p class="subtitle">Oil for Acne-Prone Skin</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $47.00</button>
+            </article>
+            
+            <!-- ARTICLE 2 -->
+            <article class="product-card back-in-stock">
+                <a href="#">
+                    <img src="images/product_2.webp" alt="Superbalm Tripeptide Vanilla Lip Squeeze">
+                </a>
+                <div class="center">
+                    <h2>Superbalm Tripeptide Vanilla Lip Squeeze</h2>
+                    <p class="subtitle">Tri-Peptide Vanilla Lip Squeeze</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $20.00</button>
+            </article>
+            
+            <!-- ARTICLE 3 -->
+            <article class="product-card">
+                <a href="#">
+                    <img src="images/product_3.webp" alt="Sunburst Mineral SPF 50">
+                </a>
+                <div class="center">
+                    <h2>Sunburst Mineral SPF 50 Sunscreen</h2>
+                    <p class="subtitle">Hydrating Mineral SPF 50</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $40.00</button>
+            </article>
+            
+            <!-- ARTICLE 4 -->
+            <article class="product-card">
+                <a href="#">
+                    <img src="images/product_4.webp" alt="Meltdown Gel Cream">
+                </a>
+                <div class="center">
+                    <h2>Meltdown Gel Cream with Ceramides</h2>
+                    <p class="subtitle">Oil Free Gel Cream for Acne-Prone Skin</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $28.00</button>
+            </article>
+            
+            <!-- ARTICLE 5 -->
+            <article class="product-card">
+                <a href="#">
+                    <img src="images/product_5.webp" alt="Milky Fade Serum">
+                </a>
+                <div class="center">
+                    <h2>Milky Fade Serum</h2>
+                    <p class="subtitle">Spot and Scar Fade Serum</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $47.00</button>
+            </article>
+            
+            <!-- ARTICLE 6 -->
+            <article class="product-card">
+                <a href="#">
+                    <img src="images/product_6.webp" alt="Meltdown Daily Balancing Gel Cleanser">
+                </a>
+                <div class="center">
+                    <h2>Meltdown Daily Balancing Gel Cleanser</h2>
+                    <p class="subtitle">Gel Cleanser for Acne-Prone Skin</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $32.00</button>
+            </article>
+            
+            <!-- ARTICLE 7 -->
+            <article class="product-card">
+                <a href="#">
+                    <img src="images/product_7.webp" alt="Blume Buds Power Patches">
+                </a>
+                <div class="center">
+                    <h2>Blume Buds Power Patches for Acne</h2>
+                    <p class="subtitle">Power Patches for Acne-Prone Skin</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $17.00</button>
+            </article>
+            
+            <!-- ARTICLE 8 -->
+            <article class="product-card">
+                <a href="#">
+                    <img src="images/product_8.webp" alt="Daydreamer Face Wash">
+                </a>
+                <div class="center">
+                    <h2>Daydreamer Face Wash</h2>
+                    <p class="subtitle">Super Gentle Face Wash</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $20.00</button>
+            </article>
+            
+            <!-- ARTICLE 9 -->
+            <article class="product-card">
+                <a href="#">
+                    <img src="images/product_9.webp" alt="Superpower Clay Mask">
+                </a>
+                <div class="center">
+                    <h2>Superpower Clay Mask</h2>
+                    <p class="subtitle">Pore Clarifying Clay Mask</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $40.00</button>
+            </article>
+            
+            <!-- ARTICLE 10 -->
+            <article class="product-card">
+                <a href="#">
+                    <img src="images/product_10.webp" alt="Skin Therapy Nourishing Face Oil">
+                </a>
+                <div class="center">
+                    <h2>Skin Therapy Nourishing Face Oil</h2>
+                    <p class="subtitle">All In One Hydrating Oil</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $42.00</button>
+            </article>
+            
+            <!-- ARTICLE 11 -->
+            <article class="product-card">
+                <a href="#">
+                    <img src="images/product_11.webp" alt="Cloud 9 Cramp Oil">
+                </a>
+                <div class="center">
+                    <h2>Cloud 9 Cramp Oil</h2>
+                    <p class="subtitle">Essential Oil for Cramps</p>
+                    
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span class="reviews">(4796)</span>
+                    </div>
+                    
+                </div>
+                <button>Add to cart - $20.00</button>
+            </article>
+            
+        </section>
+        
+    </main>
+    
 </body>
 </html>
